@@ -1,0 +1,89 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "AbsensiFX",
+      "request": "launch",
+      "mainClass": "projekjavafx/projek3matkul.AbsensiFX",
+      "projectName": "javafx"
+    },
+    {
+      "type": "java",
+      "name": "gui",
+      "request": "launch",
+      "mainClass": "projek3matkul.gui",
+      "projectName": "pbo_1aba214a"
+    },
+    {
+      "type": "java",
+      "name": "gui",
+      "request": "launch",
+      "mainClass": "projekjavafx/projek3matkul.gui",
+      "projectName": "javafx"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "projekjavafx/projekjavafx.Main",
+      "projectName": "javafx"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "projekjavafx.Main",
+      "projectName": "javafx"
+    },
+    {
+      "type": "java",
+      "name": "TrackingOlahraga",
+      "request": "launch",
+      "mainClass": "projekAkhir.TrackingOlahraga",
+      "projectName": "pbo_1aba214a"
+    },
+    {
+      "type": "java",
+      "name": "App",
+      "request": "launch",
+      "mainClass": "javafx.App",
+      "projectName": "javafxtesting"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "com.example.Main",
+      "projectName": "javatexttesting"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "projekAkhir.Main",
+      "projectName": "pbo_1aba214a"
+    },
+    {
+      "type": "java",
+      "name": "GUI",
+      "request": "launch",
+      "mainClass": "projekAkhir.GUI",
+      "projectName": "pbo_1aba214a"
+    },
+    {
+      "type": "java",
+      "name": "array",
+      "request": "launch",
+      "mainClass": "pert11.array",
+      "projectName": "pbo_1aba214a"
+    },
+    {
+      "type": "java",
+      "name": "Run JavaFX",
+      "request": "launch",
+      "mainClass": "Main",
+      "vmArgs": "--module-path \"C:/Users/hp5cd/Documents/Tugas Tugas/semester 3/Perrograman Berbasis Objek/javafx-sdk-25.0.1/lib\" --add-modules javafx.controls,javafx.fxml"
+    }
+  ]
+}
